@@ -76,10 +76,3 @@ while (true) {
 <sub>Building one algorithm at a time.</sub>
 
 </div>
-
-
-<br/><br/>
-
-<sub>Building one algorithm at a time.</sub>
-
-</div>
