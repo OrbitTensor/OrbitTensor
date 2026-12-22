@@ -1,37 +1,76 @@
-# Hey, I'm Fredrick 👋
+ <div align="center">
 
-### AI Engineer in Progress | Software Developer | Problem Solver
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Fredrick+%F0%9F%91%8B;Java+%26+Python+Developer;AI+Engineering+Enthusiast;Building+Intelligent+Systems" />
 
-I enjoy building intelligent systems, exploring algorithms, and engineering software that solves real-world problems.
+<p>
+  Software Developer · AI Engineering Enthusiast · Problem Solver
+</p>
 
-Currently exploring:
+<a href="https://chinwezefredrick.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-- Artificial Intelligence & Machine Learning
-- Java & Python
-- Data Structures and Algorithms
-- Neural Networks & Deep Learning
-- Backend Engineering
-
-### Tech Stack
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,nodejs,spring,postgres,mongodb,git,linux](https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,nodejs,spring,postgres,mongodb,git,linux)" /> \</p>
-
-### GitHub Stats
-
-\<p>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true)" />
-\</p>
-
-### Currently Working On
-
-- Building algorithms and problem-solving projects.
-- Exploring AI engineering with Java and Python.
-- Improving my software engineering fundamentals.
-
-### Connect With Me
-
-[Twitter/X](https://x.com/FredrickOrbitUI)
+</div>
 
 ---
 
-*"Building one algorithm at a time."*
+## About Me
+
+I'm Fredrick, a software developer passionate about algorithms, backend engineering, and artificial intelligence.
+
+I enjoy understanding how things work, solving complex problems, and building software from the ground up.
+
+- Exploring AI Engineering and Machine Learning.
+- Learning Java and Python.
+- Practising Data Structures and Algorithms.
+- Building intelligent and scalable applications.
+- Interested in Neural Networks and Deep Learning.
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,c,js,ts,react,nextjs,nodejs,spring,postgres,mongodb,supabase,git,linux&perline=7" />
+
+</div>
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=OrbitTensor&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrbitTensor&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+## Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/OrbitTensor/OrbitTensor/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
+
+## Current Focus
+
+```java
+while (true) {
+    learn();
+    build();
+    solveProblems();
+    improve();
+}
+```
+
+## Connect
+
+<div align="center">
+
+<a href="https://chinwezefredrick.vercel.app">Portfolio</a> · <a href="https://github.com/OrbitTensor">GitHub</a>
+
+<br/><br/>
+
+<sub>Building one algorithm at a time.</sub>
+
+</div>
