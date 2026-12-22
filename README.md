@@ -6,8 +6,8 @@
   Software Developer · AI Engineering Enthusiast · Problem Solver
 </p>
 
-<a href="https://chinwezefredrick.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="https://x.com/FredrickOrbitUI">
+  <img src="https://img.shields.io/badge/Follow%20me%20on-X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 
 </div>
@@ -63,11 +63,20 @@ while (true) {
 }
 ```
 
+
 ## Connect
 
 <div align="center">
 
-<a href="https://chinwezefredrick.vercel.app">Portfolio</a> · <a href="https://github.com/OrbitTensor">GitHub</a>
+<a href="https://x.com/FredrickOrbitUI">X (Twitter)</a> ·
+<a href="https://github.com/OrbitTensor">GitHub</a>
+
+<br/><br/>
+
+<sub>Building one algorithm at a time.</sub>
+
+</div>
+
 
 <br/><br/>
 
