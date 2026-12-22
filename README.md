@@ -44,6 +44,28 @@ I enjoy understanding how things work, solving complex problems, and building so
 
 </div>
 
+
+## AI Engineering Journey
+
+Currently exploring the engineering behind intelligent systems.
+
+- Machine Learning and predictive modelling
+- Neural Networks and Deep Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Tool Calling
+- Model Deployment and API Integration
+- Vector Databases and Embeddings
+
+## Currently Learning
+
+- Python for Machine Learning
+- Linear Algebra and Statistics
+- Machine Learning Algorithms
+- Deep Learning with PyTorch
+- AI Application Development
+- Java AI Integration
+
 ## Contribution Graph
 
 <div align="center">
